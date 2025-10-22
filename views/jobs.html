@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Job Board</h2>
+      <button class="logout" onclick="logout()">Logout</button>
+    </div>
+
+    <!-- Job detail will be rendered here when opening jobs.html?id=<jobId> -->
+    <div id="job-detail"></div>
+
+    <div class="form-box">
+      <h3>Create Job</h3>
+      <input id="title" type="text" placeholder="Job Title" />
+      <input id="company" type="text" placeholder="Company" />
+      <input id="location" type="text" placeholder="Location" />
+      <textarea id="desc" placeholder="Description"></textarea>
+      <button onclick="createJob()">Post Job</button>
+    </div>
+
+   
+
+  <script src="script.js"></script>
+ <a href="./jobs-list.html">Available Jobs</a>
+</body>
+</html>
